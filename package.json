@@ -1,0 +1,54 @@
+{
+  "name": "openclaw-mem0-async",
+  "version": "0.4.0",
+  "type": "module",
+  "description": "Async autoCapture fork of @mem0/openclaw-mem0 — non-blocking memory extraction for OpenClaw agents with local LLM support",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Skywarder0409/openclaw-mem0-async.git"
+  },
+  "author": "Skywarder0409",
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "memory",
+    "mem0",
+    "long-term-memory",
+    "async",
+    "ollama",
+    "llama-cpp",
+    "local-llm"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "openclaw.plugin.json"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "0.34.47",
+    "mem0ai": "^2.4.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3",
+    "vitest": "^4.0.18"
+  }
+}
